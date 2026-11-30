@@ -22,7 +22,15 @@
 
 
 - **Source** : [Specifying JavaScriptTC39](https://tc39.es/)
-- **Source** : [] **Source** : [proposal-defer-import-eval](https://github.com/tc39/proposal-defer-import-eval/blob/main/alternatives.md) 
+- **Source** : [proposal-defer-import-eval](https://github.com/tc39/proposal-defer-import-eval/blob/main/alternatives.md) 
 - **Ce que j'ai appris** : Rather than introduce a new form of module import, we could expose the steps of dynamic import. This would allow developers to write their own libraries specific to their needs. For example, if a developer wishes to only load the file asynchronously, but evaluate the module synchronously later.
 - **Pourquoi c'est utile pour un développeur web** : si un developeur (nous) pouvons ecrire nos propres fonctions nous pourrions nous faciliter le travail avec les fonctions regulierement utilisees.
 - **Ce que je vais faire ou vérifier** : il faudrait apporofondir les exemples de nouvelles fonctions crees, et lire la documentation corellée au fonctions crees par des developeurs pour savoir si l'on souhaite l'integrer a nos librarys.
+
+
+## 30/11/2026 — Injection xss
+
+- **Source** : [A05 - Injection ](https://top10.owasp.org/2025/A05_2025-Injection/) — OWASP
+- **Ce que j'ai appris** : une injection, c’est une donnée envoyée par l’utilisateur qui est interprétée comme une commande (SQL, système, HTML ou JavaScript) ; le XSS en est une forme, dans le navigateur.
+- **Pourquoi c'est utile pour un développeur web** : c'est utile pour eviter des failles de securité si un champ se transforme en interpretateur de commande suite a une saisie executant un code malveillant.
+- **Ce que je vais faire ou vérifier** : suivre les conseils de l'owasp, clarifier et filtrer les donees entrees sur des sites ou application.
