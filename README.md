@@ -34,3 +34,11 @@
 - **Ce que j'ai appris** : une injection, c’est une donnée envoyée par l’utilisateur qui est interprétée comme une commande (SQL, système, HTML ou JavaScript) ; le XSS en est une forme, dans le navigateur.
 - **Pourquoi c'est utile pour un développeur web** : c'est utile pour eviter des failles de securité si un champ se transforme en interpretateur de commande suite a une saisie executant un code malveillant.
 - **Ce que je vais faire ou vérifier** : suivre les conseils de l'owasp, clarifier et filtrer les donees entrees sur des sites ou application.
+
+
+## JJ/MM/AAAA — Titre court du sujet
+
+- **Source** : [HTML5 Security Cheat Sheet - Local Storage](https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html#local-storage) — OWASP
+- **Ce que j'ai appris** : nos donees sensibles lors ce qu'on surf sur internet etait stockees sur le cotee server, et etait vulnerables et accesibles par une personne tierce. depuis la plus part des navigateurs internets ont changees le lieu de stockage des informations sensisbles et les ont mis cotee client pour que le client gere lui meme ses informations sensibles, meme si certains sites web continuent a stocker cotee cloud les informations senisbles.
+- **Pourquoi c'est utile pour un développeur web** : le site indique des moyens de gerer ces informations et de les stocker en lieu sur lors d'une session.
+- **Ce que je vais faire ou vérifier** : utiliser les bonnes balises, stocker les informations client sur sa propre machine, minimiser les risques du vol d'informations personnelles
